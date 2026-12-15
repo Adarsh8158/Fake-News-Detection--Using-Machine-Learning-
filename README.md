@@ -10,7 +10,6 @@ A TF-IDF + Logistic Regression classifier that labels news articles as **Real** 
 **Try it live: [fake-news-detector-adarsh.streamlit.app](https://fake-news-detector-adarsh.streamlit.app)**
 *(Free hosting: if the app is asleep, click "Wake up" and wait a few seconds.)*
 
-![App screenshot](docs/app-screenshot.png)
 
 ## Highlights
 
